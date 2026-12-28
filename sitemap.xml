@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://mateocordobatoro.github.io/blog/index.html</loc>
-    <lastmod>2026-12-27T22:16:40.480Z</lastmod>
-  </url>
-  <url>
     <loc>https://mateocordobatoro.github.io/index.html</loc>
-    <lastmod>2026-12-27T22:16:40.481Z</lastmod>
+    <lastmod>2026-12-28T06:35:23.361Z</lastmod>
   </url>
   <url>
-    <loc>https://mateocordobatoro.github.io/projects.html</loc>
-    <lastmod>2026-12-27T22:16:40.481Z</lastmod>
+    <loc>https://mateocordobatoro.github.io/blog/index.html</loc>
+    <lastmod>2026-12-28T06:35:23.360Z</lastmod>
   </url>
   <url>
     <loc>https://mateocordobatoro.github.io/blog/posts/object-extraction-thresholding/index.html</loc>
-    <lastmod>2026-12-27T22:16:46.131Z</lastmod>
+    <lastmod>2026-12-28T06:35:26.097Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mateocordobatoro.github.io/projects.html</loc>
+    <lastmod>2026-12-28T06:35:23.361Z</lastmod>
   </url>
 </urlset>
